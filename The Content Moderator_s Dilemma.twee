@@ -1,0 +1,121 @@
+:: StoryTitle
+The Content Moderator's Dilemma
+
+
+:: StoryData
+{
+  "ifid": "272BBA4D-E975-4FE4-B955-11FC9073786B",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "Start",
+  "zoom": 1
+}
+
+
+:: Apologize {"position":"650,725","size":"100,100"}
+You decide to backtrack, restore the video, and issue a public apology admitting your moderation team overstepped.
+
+While free-speech advocates praise your humility, the unmoderated deepfake continues to spread rapidly, causing real-world panic and confusion. You saved your reputation with the press, but instagram is now viewed as completely unreliable during a crisis.
+
+[[View Project Conclusion & Credits->Conclusion]]
+
+
+:: BanGroup {"position":"512.5,725","size":"100,100"}
+You double down and ban the whistleblower group's accounts entirely for violating terms of service. 
+
+Instead of quieting the situation, it backfires completely. The leaked memos hit the internet anyway, proving that instagram tried to suppress internal debates about the deepfake. Now, public trust in your platform has completely plummeted, and employees are staging a walkout over censorship concerns.
+
+[[View Project Conclusion & Credits->Conclusion]]
+
+
+:: Conclusion {"position":"700,900","size":"100,100"}
+You have explored the complex balancing act between online freedom of speech, platform responsibility, and the threat of manipulated media. 
+
+## Key Takeaways
+* **Censorship vs. Safety:** Absolute free speech can amplify dangerous misinformation, but heavy-handed moderation risks silencing legitimate voices.
+* **The Speed of Viral Content:** Algorithms often reward outrage, making fast moderation decisions a high-stakes guessing game.
+
+## Credits
+* **Sources Used:** Class discussions on Freedom of Speech, Platform Liability, and how to use twine.
+
+
+[[Play Again->Start]]
+
+
+:: DenyLeak {"position":"775,725","size":"100,100"}
+You deny everything to the journalist and claim the algorithm functions completely autonomously without human interference.
+
+The journalist publishes the story anyway, juxtaposing your statement with undeniable proof of manual tampering. Caught in an obvious public lie, your credibility is destroyed, and calls for government regulation of tech algorithms reach an all-time high.
+
+[[View Project Conclusion & Credits->Conclusion]]
+
+
+:: HoldGround {"position":"700,600","size":"100,100"}
+You hold your ground, keeping the warning label up while publishing a detailed transparency report explaining why the video was flagged.
+
+The boycott is fierce for a few days, but investigative journalists and independent watchdogs heavily praise your transparency. Over time, users begin to appreciate that Instagram explains its decisions rather than hiding behind a black box.
+
+[[View Project Conclusion & Credits->Conclusion]]
+
+
+:: ProposeFramework {"position":"887.5,725","size":"100,100"}
+You confess to the manipulation and use the moment to pitch a brand-new industry-wide framework for transparent algorithmic moderation, acknowledging that hidden suppression doesn't work.
+
+It's a risky move that earns you a stern warning from company executives, but tech policy experts embrace your honesty. You spark a much-needed global conversation on how social media platforms should handle disputed content.
+
+[[View Project Conclusion & Credits->Conclusion]]
+
+
+:: Start {"position":"700,350","size":"100,100"}
+It's 8:00 AM on a Monday. You sit down at your desk as the lead content moderator for the major social media platform Instagram. Suddenly, your dashboard lights up. 
+
+A breaking news video is rapidly going viral, showing a controversial political speech and an alleged cover-up. 
+
+- Half your team flags it as a vital group called "whistleblower" exposing corruption, they argue that you should not take it down.
+
+- Independent fact-checkers are screaming that it's an advanced AI-generated deepfake designed to cause mass panic.
+
+What do you do?
+
+[[Take the video down immediately.->TakeDown]]
+[[Leave the video up with a warning label.->WarningLabel]]
+[[Algorithmic throttling (hide it quietly).->Throttle]]
+
+
+:: TakeDown {"position":"575,475","size":"100,100"}
+You decide to delete the video entirely to stop the potential misinformation from spreading.
+
+Within an hour, your decision makes national news. Activists and free-speech advocates are accusing your Instagram of corporate censorship and silencing political dissent. Lawmakers are threatening emergency hearings on platform overreach. 
+
+Now, the whistleblower group is threatening to leak internal company converstations to the press in retaliation, claiming your censorship is politically motivated.
+
+What is your next move?
+
+[[Double down: Ban the whistleblower group's accounts for violating terms of service.->BanGroup]]
+[[Backtrack: Restore the video and issue a public apology for overstepping.->Apologize]]
+
+
+:: Throttle {"position":"825,475","size":"100,100"}
+You try to find a middle ground: you don't delete it or label it, but you quietly tweak the algorithm to reduce its visibility in user feeds.
+
+It's a clever compromise, but tech-savvy users quickly notice the suppressed engagement numbers. Soon, both sides are furious: free-speech advocates accuse you of biased manipulation, while fact-checkers say you didn't do enough to stop a toxic lie. 
+
+Worse, a tech journalist just emailed you asking for comment on leaked internal data proving you manually altered the algorithm.
+
+How do you respond to the journalist?
+
+[[Deny everything and claim the algorithm functions completely autonomously.->DenyLeak]]
+[[Confess and pitch a new industry-wide framework for transparent algorithmic moderation.->ProposeFramework]]
+
+
+:: WarningLabel {"position":"700,475","size":"100,100"}
+You choose to protect free expression, leaving the video up but putting a prominent "Disputed Content" label on it.
+
+By noon, the damage is worse than expected. Millions of users shared the clip before noticing the warning label, and real-world protests have erupted. The creators of the video claim your warning label is an unfair attempt to suppress their freedom of speech and are organizing a massive boycott against Instagram.
+
+Advertisers are starting to pull their spending out of fear of being associated with the chaos.
+
+What do you do next?
+
+[[Cave to advertisers: Remove the content entirely to save company revenue.->TakeDown]]
+[[Hold your ground: Keep the warning label up and release a transparency report on content moderation.->HoldGround]]
